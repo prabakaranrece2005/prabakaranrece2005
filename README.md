@@ -1,8 +1,10 @@
 <div align="center">
-  <img src="Git Banner.png" width="150" height="150" style="border-radius:50%;">
-  <h2>Hi, I'm Praba Karan 👋</h2>
-  <p>Embedded Systems Enthusiast | C Programmer</p>
+  <img src="Git banner.png" width="100%" alt="Profile Banner">
 </div>
+
+# Hi, I'm Praba Karan 👋
+
+Embedded Systems Enthusiast | C Programmer
 # Hi, I'm Praba Karan 👋
 
 💻 C & C++ Programmer | Embedded Systems Enthusiast
