@@ -29,32 +29,14 @@ I'm an aspiring Embedded Systems Engineer passionate about low-level programming
 - GPIO, Timers, Interrupts
 - UART
 - Bare-metal programming
-
 ---
-
-### 📂 Projects
-
-- **Steganography** – Hiding and extracting information from image files.
-- **Address Book** – Contact management application using C.
-- **Inverted Search Engine** – Indexing words from files using data structures.
-- **Lexical Analyzer** – Tokenizing and analyzing source code.
-- **MP3 Tag Reader** – Reading and modifying MP3 metadata.
-- **Embedded Projects** – Microcontroller-based applications using PIC and Embedded C.
-
----
-
-### 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-
 ---
 
 ### 🔗 Connect With Me
 
 - LinkedIn: [Add your LinkedIn profile](https://linkedin.com)
 - GitHub: [My GitHub](https://github.com/YOUR_USERNAME)
+- Email: [prabakaraneie26@gmail.com]
 
 ---
 
