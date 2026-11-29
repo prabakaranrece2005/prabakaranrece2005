@@ -4,9 +4,6 @@
 
 # Hi, I'm Praba Karan 👋
 
-Embedded Systems Enthusiast | C Programmer
-# Hi, I'm Praba Karan 👋
-
 💻 C & C++ Programmer | Embedded Systems Enthusiast
 
 - Strong foundation in C programming.
