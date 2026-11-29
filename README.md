@@ -1,16 +1,21 @@
 ## Hi there 👋
 
-<!--
-**prabakaranrece2005/prabakaranrece2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Praba Karan 👋
 
-Here are some ideas to get you started:
+💻 C & C++ Programmer | Embedded Systems Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Strong foundation in C programming.
+- Interested in Embedded Systems and Firmware Development.
+- Learning Microcontrollers, Embedded C and Linux.
+- Passionate about problem-solving and low-level programming.
+
+### Skills
+- **Languages:** C, C++
+- **Embedded:** Arduino, Microcontrollers, UART, SPI, I2C
+- **Tools:** Linux, Git, GitHub
+
+### Connect with me
+- [LinkedIn](https://www.linkedin.com/in/prabakaran-r/)
+- [GitHub](https://github.com/YOUR_USERNAME)
+
+⭐ Always learning and building!
