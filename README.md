@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Praba Karan 👋
 
 💻 C & C++ Programmer | Embedded Systems Enthusiast
