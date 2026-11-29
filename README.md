@@ -2,7 +2,7 @@
   <img src="Git Banner.png" width="100%" alt="Profile Banner">
 </div>
 
-#                            Hi 👋, I'm Prabakaran
+                           # Hi 👋, I'm Prabakaran
 
 ### Embedded Systems Engineer | Embedded C | Microcontrollers | Firmware Development
 
