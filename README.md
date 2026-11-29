@@ -36,7 +36,7 @@ I'm an aspiring Embedded Systems Engineer passionate about low-level programming
 
 - LinkedIn: [Add your LinkedIn profile](https://linkedin.com)
 - GitHub: [My GitHub](https://github.com/YOUR_USERNAME)
-- Email: [prabakaraneie26@gmail.com]
+- Email: prabakaraneie26@gmail.com
 
 ---
 
