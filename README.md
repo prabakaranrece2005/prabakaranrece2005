@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="Git banner.png" width="100%" alt="Profile Banner">
+  <img src="Git Banner.png" width="100%" alt="Profile Banner">
 </div>
 
 # Hi, I'm Praba Karan 👋
