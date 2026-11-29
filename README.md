@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="profile.jpg" width="150" height="150" style="border-radius:50%;">
+  <h2>Hi, I'm Praba Karan 👋</h2>
+  <p>Embedded Systems Enthusiast | C Programmer</p>
+</div>
 # Hi, I'm Praba Karan 👋
 
 💻 C & C++ Programmer | Embedded Systems Enthusiast
